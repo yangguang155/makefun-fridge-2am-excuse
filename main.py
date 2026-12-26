@@ -8,6 +8,7 @@ under the 15-word limit) to entry.txt in the output directory.
 import os
 from pathlib import Path
 
+# Final line: 8 words (limit under 15), one line, no trailing newline.
 EXCUSE = "Ask the freezer. Silent type. Mouth suspiciously full."
 
 
